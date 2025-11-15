@@ -32,6 +32,8 @@ SELECT *
 FROM KhachHangThanThiet
 WHERE LanCuoiMuaHang < '2023-09-01';
 
+SET SQL_SAFE_UPDATES = 0;
+
 UPDATE KhachHangThanThiet
 SET ThanhPho = 'Khách hàng cũ'
 WHERE LanCuoiMuaHang < '2023-09-01';
